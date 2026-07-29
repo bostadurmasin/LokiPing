@@ -49,6 +49,6 @@ Because of this aggressive network discovery behavior—and especially if you co
 
 ### Option 2: Standalone Executable
 *(Note: Requires Administrator privileges for LLDP packet capture and deep WMI queries)*
-1. Go to the Releases page
+1. Go to the Releases page, [Releases](https://github.com/bostadurmasin/LokiPing/releases/) 
 2. Download LokiPing.exe
 3. Right-click the executable and select Run as Administrator.
