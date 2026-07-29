@@ -2,7 +2,9 @@
 
 🚀 **LokiPing** is proudly developed and open-sourced by the team behind [Boşta Durmasın](https://www.bostadurmasin.com) - an innovative AI web application platform. We built this tool to solve our own infrastructure visibility challenges, and now we are sharing it with the open-source community!
 
-LokiPing is an advanced, lightweight, and completely agentless network discovery and asset management tool for Windows environments. It goes beyond traditional scanning by combining Layer-2 ARP resolution, direct CIM/WMI hardware querying, and deep packet inspection (LLDP/CDP) to give system administrators absolute visibility into their networks.
+LokiPing is a high-performance, completely agentless network discovery and infrastructure mapping engine. While the executable runs on a Windows host, its reach spans across your entire network ecosystem. 
+
+By aggressively combining **Layer-2 ARP resolution**, asynchronous **Layer-4 port scanning**, deep **Layer-7 WMI hardware extraction**, and raw **LLDP/CDP packet sniffing**, LokiPing eliminates network blind spots. It doesn't just ping IPs; it interrogates and categorizes every connected asset. Whether it is a Fortinet/Palo Alto Firewall, a Cisco/Aruba Switch, a Windows PC/Server, a Linux server, an APC PDU, or a standard VoIP phone, LokiPing instantly identifies the vendor, active ports, connected switch interfaces, VLANs, and operational status—delivering absolute, cross-layer network visibility in seconds.
 
 ---
 
