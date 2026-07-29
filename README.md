@@ -23,8 +23,12 @@ Unlike standard ping utilities that only show if an IP is alive, LokiPing digs d
 
 ## 📸 Dashboard & Interface
 
-*(Note to developer: Add a nice screenshot of the LokiPing GUI here)*
-![LokiPing Screenshot](link-to-your-image.png)
+![LokiPing Screenshot - 1](lokiping_screenshot_1.png)
+![LokiPing Screenshot - 2](lokiping_screenshot_2.png)
+![LokiPing Screenshot - 3](lokiping_screenshot_3.png)
+![LokiPing Screenshot - 4](lokiping_screenshot_4.png)
+![LokiPing Screenshot - 5](lokiping_screenshot_5.png)
+![LokiPing Screenshot - 6](lokiping_screenshot_6.png)
 
 ---
 
