@@ -39,9 +39,16 @@ Because of this aggressive network discovery behavior—and especially if you co
 ---
 
 ## 🛠️ How to Use
-*(Note: Requires Administrator privileges for LLDP packet capture and deep WMI queries)*
+
 ### Option 1: Run via PowerShell (Recommended)
+*(Note: Requires Administrator privileges for LLDP packet capture and deep WMI queries)*
 1. Download the `LokiPing.ps1` file.
 2. Right-click the file and select **Run with PowerShell**, OR open an elevated PowerShell prompt and run:
    ```powershell
    .\LokiPing.ps1
+
+### Option 2: Standalone Executable
+*(Note: Requires Administrator privileges for LLDP packet capture and deep WMI queries)*
+1. Go to the Releases page
+2. Download LokiPing.exe
+3. Right-click the executable and select Run as Administrator.
