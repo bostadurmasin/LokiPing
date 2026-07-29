@@ -1,3 +1,6 @@
+![Downloads](https://img.shields.io/github/downloads/bostadurmasin/LokiPing/total?style=for-the-badge&color=007ACC)
+![License](https://img.shields.io/github/license/bostadurmasin/LokiPing?style=for-the-badge&color=2ECC71)
+
 # 🦅 LokiPing - Ultimate IT Admin Network Scanner
 
 🚀 **LokiPing** is proudly developed and open-sourced by the team behind [Boşta Durmasın](https://www.bostadurmasin.com) - an innovative AI web application platform. We built this tool to solve our own infrastructure visibility challenges, and now we are sharing it with the open-source community!
