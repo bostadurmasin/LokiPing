@@ -58,3 +58,9 @@ Because of this aggressive network discovery behavior—and especially if you co
 1. Go to the Releases page, [Releases](https://github.com/bostadurmasin/LokiPing/releases/) 
 2. Download LokiPing.exe
 3. Right-click the executable and select Run as Administrator.
+
+## 🙌 Acknowledgments & Credits
+
+LokiPing is built on the power of community-driven development. A special thanks goes out to the following project:
+
+* **[PSDiscoveryProtocol](https://github.com/lahell/PSDiscoveryProtocol)** by *lahell*: The raw LLDP/CDP packet sniffing engine within LokiPing was heavily inspired by and utilizes the brilliant foundational work provided in this repository. Thank you for making deep network discovery accessible via PowerShell!
